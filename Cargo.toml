@@ -607,3 +607,6 @@ tikv-jemalloc-sys = { git = "https://github.com/warpdotdev/jemallocator.git", re
 [patch."https://github.com/warpdotdev/session-sharing-protocol.git"]
 # Uncomment for local development of session-sharing-protocol
 # session-sharing-protocol = { path = "../session-sharing-protocol" }
+
+[patch."https://github.com/warpdotdev/command-signatures.git"]
+warp-command-signatures = { path = "../command-signatures/command-signatures" }
